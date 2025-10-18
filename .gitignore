@@ -1,0 +1,8 @@
+__pycache__/
+outputs/
+results/
+venv/
+*.h5
+*.ckpt
+*.pyc
+.env
